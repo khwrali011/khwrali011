@@ -1,15 +1,16 @@
-## Hi there 👋 I'm Khawar Ali
+### Hi there 👋 I'm Khawar Ali
 
-**Senior AI Engineer | Generative AI | Agentic AI | Machine Learning**
+**Senior AI Engineer | Machine Learning | Generative AI | Agentic AI**
 
-I build and deploy intelligent AI systems, combining machine learning, generative AI, and real-time applications to solve complex business problems.
+I'm an AI Engineer with 4+ years of experience building intelligent systems across Machine Learning, Data Science, Generative AI, NLP, Computer Vision, and Voice AI.
 
-- 🔭 Working across **AI Agents, LLMs, Voice AI, Predictive ML, and Computer Vision**
-- 🧠 Experienced in taking AI solutions from **research and experimentation to production**
-- 🎙️ Building real-time conversational AI, voice agents, and intelligent automation systems
-- 🛠️ Tech stack: Python, PyTorch, Scikit-learn, OpenAI, LangGraph, LiveKit, MCP, FastAPI, Docker
-- 🤝 Open to collaborating on impactful AI products, applied research, and intelligent business solutions
-- 💬 Ask me about Machine Learning, Generative AI, AI Agents, NLP, Computer Vision, and Voice AI
-- 📫 Reach me at: khwrali011@gmail.com
-- ⚡ Fun fact: Started my academic journey in Mechanical Engineering and ended up building intelligent machines!
+- 🔭 Working on **Machine Learning, Generative AI, AI Agents, and real-world AI applications**
+- 🎓 Pursuing an **MS in Artificial Intelligence at LUMS**
+- 📚 Published research at **WindEurope 2023** on Artificial Neural Networks for wind speed time-series forecasting across locations in Pakistan.
+- 🤝 Open to collaborating on **Machine Learning projects, applied AI research, and PhD opportunities**.
+- 💬 Happy to discuss AI, Machine Learning, research, and building production-ready intelligent systems.
+- ♟️ Chess enthusiast — always up for a strategic battle.
+- 🏏 Cricket enthusiast — passionate about the game beyond just the numbers.
+- ⚡ Fun fact: My academic journey started with Mechanical Engineering and eventually led me to Artificial Intelligence.
+- 📫 Reach me at: **khwrali011@gmail.com**
 
